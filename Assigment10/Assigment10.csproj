@@ -7,4 +7,9 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <PackageReference Include="IKVM" Version="8.16.4" />
+    <PackageReference Include="SolrNet.Core" Version="1.2.1" />
+  </ItemGroup>
+
 </Project>
